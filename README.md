@@ -22,12 +22,6 @@
 <a href="mailto:lara.uiux@gmail.com">
   <img src="https://img.shields.io/badge/Contato-A87896?style=for-the-badge&logo=gmail&logoColor=white" alt="Contato"/>
 </a>
-<a href="https://www.linkedin.com/in/laracarvalhoew/">
-  <img src="https://img.shields.io/badge/LinkedIn-76548F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://portifoliouxui.vercel.app/">
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-A87896?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
-</a>
 <a href="https://github.com/Laraewellen">
   <img src="https://img.shields.io/badge/GitHub-76548F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
@@ -559,13 +553,6 @@
   <img src="https://img.shields.io/badge/Email-A87896?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<a href="https://www.linkedin.com/in/laracarvalhoew/">
-  <img src="https://img.shields.io/badge/LinkedIn-76548F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://portifoliouxui.vercel.app/">
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-A87896?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
-</a>
 
 <br><br>
 
