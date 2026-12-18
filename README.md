@@ -469,9 +469,7 @@
   src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Laraewellen&theme=tokyonight&bg_color=00000000&title_color=76548F&icon_color=76548F&border_color=00000000"
   width="390"
   alt="Estatísticas do GitHub"
-/>
-
-<img
+/> <img
   src="https://github-readme-stats.vercel.app/api/top-langs?username=Laraewellen&layout=compact&theme=buefy&bg_color=00000000&title_color=76548F&text_color=B6A0D2&hide_border=true&langs_count=6"
   alt="Linguagens mais utilizadas"
   width="390"
